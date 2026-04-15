@@ -1,0 +1,16 @@
+meta {
+  name: STAGING CREATE PAYMENT SESSION
+  type: http
+  seq: 3
+}
+
+patch {
+  url: https://flask-products.solcraftdevs.com/api/orders/approve
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

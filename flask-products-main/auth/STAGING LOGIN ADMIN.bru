@@ -1,0 +1,23 @@
+meta {
+  name: STAGING LOGIN ADMIN
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://localhost:5000/api/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email" : "king@storefront",
+    "password":"storepass819284"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

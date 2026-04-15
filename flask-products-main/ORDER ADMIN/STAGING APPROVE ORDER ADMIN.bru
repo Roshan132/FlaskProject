@@ -1,0 +1,26 @@
+meta {
+  name: STAGING APPROVE ORDER ADMIN
+  type: http
+  seq: 6
+}
+
+patch {
+  url: http://localhost:5000/api/orders/approve
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJlbWFpbCI6ImtpbmdAc3RvcmVmcm9udCIsImV4cCI6MTc2NDE0MzgwMn0.lq67syeDZT_E5kV9gXrO1ApkRiXDg8YWyhGqnVh1slU
+}
+
+body:json {
+  {
+    "order_id":4
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

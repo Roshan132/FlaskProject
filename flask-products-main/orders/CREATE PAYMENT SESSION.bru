@@ -1,0 +1,20 @@
+meta {
+  name: CREATE PAYMENT SESSION
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:5000/api/orders/create
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0LCJlbWFpbCI6ImN1c3RvbWVyQHN0b3JlZnJvbnQuY29tIiwiZXhwIjoxNzY0MTU3OTUzfQ.xaIcJy0ab9uxfHX59FGRAWXH59Rz_TKn8KPM9mgyqO4
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

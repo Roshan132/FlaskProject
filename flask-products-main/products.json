@@ -1,0 +1,482 @@
+[
+    {
+        "name": "iPhone 15 Pro",
+        "description": "Latest Apple flagship with A17 Pro chip",
+        "price": 134900,
+        "currency": "INR",
+        "stock": 50,
+        "category": "Smartphones"
+    },
+    {
+        "name": "Samsung Galaxy S24 Ultra",
+        "description": "Premium Android phone with S Pen",
+        "price": 129999,
+        "currency": "INR",
+        "stock": 45,
+        "category": "Smartphones"
+    },
+    {
+        "name": "MacBook Air M3",
+        "description": "Lightweight laptop with M3 chip, 16GB RAM",
+        "price": 114900,
+        "currency": "INR",
+        "stock": 30,
+        "category": "Laptops"
+    },
+    {
+        "name": "Sony WH-1000XM5",
+        "description": "Premium noise-cancelling headphones",
+        "price": 29990,
+        "currency": "INR",
+        "stock": 100,
+        "category": "Audio"
+    },
+    {
+        "name": "iPad Pro 12.9",
+        "description": "Professional tablet with M2 chip",
+        "price": 112900,
+        "currency": "INR",
+        "stock": 25,
+        "category": "Tablets"
+    },
+    {
+        "name": "Dell XPS 15",
+        "description": "High-performance Windows laptop",
+        "price": 159999,
+        "currency": "INR",
+        "stock": 20,
+        "category": "Laptops"
+    },
+    {
+        "name": "AirPods Pro 2",
+        "description": "Apple wireless earbuds with ANC",
+        "price": 24900,
+        "currency": "INR",
+        "stock": 150,
+        "category": "Audio"
+    },
+    {
+        "name": "PlayStation 5",
+        "description": "Next-gen gaming console",
+        "price": 54990,
+        "currency": "INR",
+        "stock": 40,
+        "category": "Gaming"
+    },
+    {
+        "name": "LG OLED TV 55 inch",
+        "description": "4K Smart TV with perfect blacks",
+        "price": 139990,
+        "currency": "INR",
+        "stock": 15,
+        "category": "Televisions"
+    },
+    {
+        "name": "Kindle Paperwhite",
+        "description": "E-reader with adjustable warm light",
+        "price": 13999,
+        "currency": "INR",
+        "stock": 80,
+        "category": "E-Readers"
+    },
+    {
+        "name": "Google Pixel 8 Pro",
+        "description": "Flagship Android phone with advanced AI features",
+        "price": 106999,
+        "currency": "INR",
+        "stock": 35,
+        "category": "Smartphones"
+    },
+    {
+        "name": "Microsoft Surface Laptop 5",
+        "description": "Premium Windows laptop with touchscreen",
+        "price": 142999,
+        "currency": "INR",
+        "stock": 25,
+        "category": "Laptops"
+    },
+    {
+        "name": "Samsung Galaxy Watch 6",
+        "description": "Advanced smartwatch with health tracking",
+        "price": 32999,
+        "currency": "INR",
+        "stock": 60,
+        "category": "Wearables"
+    },
+    {
+        "name": "Apple Watch Series 9",
+        "description": "Latest smartwatch with health and fitness features",
+        "price": 44900,
+        "currency": "INR",
+        "stock": 55,
+        "category": "Wearables"
+    },
+    {
+        "name": "Sony PlayStation VR2",
+        "description": "Next-gen virtual reality headset for PS5",
+        "price": 57999,
+        "currency": "INR",
+        "stock": 30,
+        "category": "Gaming"
+    },
+    {
+        "name": "Bose QuietComfort Earbuds II",
+        "description": "Premium wireless earbuds with noise cancellation",
+        "price": 27900,
+        "currency": "INR",
+        "stock": 75,
+        "category": "Audio"
+    },
+    {
+        "name": "Samsung Galaxy Tab S9 Ultra",
+        "description": "Large Android tablet with S Pen support",
+        "price": 109999,
+        "currency": "INR",
+        "stock": 20,
+        "category": "Tablets"
+    },
+    {
+        "name": "Dyson V15 Detect",
+        "description": "Cordless vacuum with laser dust detection",
+        "price": 62900,
+        "currency": "INR",
+        "stock": 40,
+        "category": "Home Appliances"
+    },
+    {
+        "name": "GoPro Hero 12 Black",
+        "description": "Action camera with 5.3K video recording",
+        "price": 49990,
+        "currency": "INR",
+        "stock": 50,
+        "category": "Cameras"
+    },
+    {
+        "name": "Nintendo Switch OLED",
+        "description": "Hybrid gaming console with vibrant OLED screen",
+        "price": 34999,
+        "currency": "INR",
+        "stock": 45,
+        "category": "Gaming"
+    },
+    {
+        "name": "Canon EOS R5",
+        "description": "Professional mirrorless camera with 8K video recording",
+        "price": 289999,
+        "currency": "INR",
+        "stock": 15,
+        "category": "Cameras"
+    },
+    {
+        "name": "Razer Blade 15",
+        "description": "Gaming laptop with RTX 4070 graphics",
+        "price": 219999,
+        "currency": "INR",
+        "stock": 12,
+        "category": "Laptops"
+    },
+    {
+        "name": "Garmin Fenix 7",
+        "description": "Premium multisport GPS smartwatch",
+        "price": 69990,
+        "currency": "INR",
+        "stock": 30,
+        "category": "Wearables"
+    },
+    {
+        "name": "Bose SoundLink Revolve+",
+        "description": "360-degree portable Bluetooth speaker",
+        "price": 24900,
+        "currency": "INR",
+        "stock": 65,
+        "category": "Audio"
+    },
+    {
+        "name": "DJI Mavic 3 Pro",
+        "description": "Professional drone with triple camera system",
+        "price": 189999,
+        "currency": "INR",
+        "stock": 8,
+        "category": "Drones"
+    },
+    {
+        "name": "Philips Hue Starter Kit",
+        "description": "Smart LED lighting system with color changing bulbs",
+        "price": 12999,
+        "currency": "INR",
+        "stock": 90,
+        "category": "Smart Home"
+    },
+    {
+        "name": "Xbox Series X",
+        "description": "Next-gen gaming console with 4K gaming",
+        "price": 49990,
+        "currency": "INR",
+        "stock": 35,
+        "category": "Gaming"
+    },
+    {
+        "name": "Fitbit Charge 6",
+        "description": "Advanced fitness tracker with GPS",
+        "price": 15990,
+        "currency": "INR",
+        "stock": 120,
+        "category": "Wearables"
+    },
+    {
+        "name": "Sonos Beam Gen 2",
+        "description": "Compact smart soundbar with Dolby Atmos",
+        "price": 54900,
+        "currency": "INR",
+        "stock": 25,
+        "category": "Audio"
+    },
+    {
+        "name": "Logitech MX Master 3S",
+        "description": "Wireless performance mouse for creative work",
+        "price": 10995,
+        "currency": "INR",
+        "stock": 80,
+        "category": "Computer Accessories"
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Premium Darjeeling tea leaves, 500g pack",
+        "name": "Tata Tea Premium",
+        "price": 450,
+        "stock": 200
+    },
+    {
+        "category": "Personal Care",
+        "currency": "INR",
+        "description": "Ayurvedic face cream with turmeric and saffron",
+        "name": "Himalaya Herbals Fairness Kesar Face Pack",
+        "price": 150,
+        "stock": 350
+    },
+    {
+        "category": "Clothing",
+        "currency": "INR",
+        "description": "Pure cotton kurta for men, multiple colors",
+        "name": "Manyavar Cotton Kurta",
+        "price": 1299,
+        "stock": 120
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Traditional Indian pickle, mixed vegetable variety, 1kg",
+        "name": "Mother's Recipe Mixed Pickle",
+        "price": 280,
+        "stock": 180
+    },
+    {
+        "category": "Kitchen & Dining",
+        "currency": "INR",
+        "description": "Non-stick dosa tawa, 28cm diameter",
+        "name": "Prestige Omega Deluxe Granite Dosa Tawa",
+        "price": 650,
+        "stock": 95
+    },
+    {
+        "category": "Personal Care",
+        "currency": "INR",
+        "description": "Natural hair oil with 21 herbs",
+        "name": "Dabur Amla Hair Oil 500ml",
+        "price": 220,
+        "stock": 280
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Basmati rice, premium quality, 5kg bag",
+        "name": "India Gate Basmati Rice",
+        "price": 850,
+        "stock": 150
+    },
+    {
+        "category": "Home Decor",
+        "currency": "INR",
+        "description": "Handcrafted brass diya set for pooja, pack of 5",
+        "name": "Craftsman Brass Diya Set",
+        "price": 380,
+        "stock": 110
+    },
+    {
+        "category": "Footwear",
+        "currency": "INR",
+        "description": "Comfortable Kolhapuri chappal, genuine leather",
+        "name": "Kolhapuri Leather Chappal",
+        "price": 899,
+        "stock": 85
+    },
+    {
+        "category": "Stationery",
+        "currency": "INR",
+        "description": "Premium blue ink pen, pack of 10",
+        "name": "Cello Butterflow Pen Set",
+        "price": 100,
+        "stock": 400
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Authentic masala chai mix, 1kg pack",
+        "name": "Wagh Bakri Masala Chai",
+        "price": 520,
+        "stock": 190
+    },
+    {
+        "category": "Kitchen & Dining",
+        "currency": "INR",
+        "description": "Stainless steel spice box with 7 containers",
+        "name": "Raj Stainless Steel Masala Dabba",
+        "price": 450,
+        "stock": 140
+    },
+    {
+        "category": "Personal Care",
+        "currency": "INR",
+        "description": "Ayurvedic toothpaste with neem and clove",
+        "name": "Patanjali Dant Kanti Dental Cream",
+        "price": 80,
+        "stock": 500
+    },
+    {
+        "category": "Clothing",
+        "currency": "INR",
+        "description": "Cotton saree with traditional print",
+        "name": "FabIndia Cotton Saree",
+        "price": 2450,
+        "stock": 65
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Pure desi ghee made from cow milk, 500ml",
+        "name": "Amul Pure Ghee",
+        "price": 420,
+        "stock": 220
+    },
+    {
+        "category": "Kitchen & Dining",
+        "currency": "INR",
+        "description": "Aluminium pressure cooker, 3 liter capacity",
+        "name": "Hawkins Contura Pressure Cooker",
+        "price": 1850,
+        "stock": 75
+    },
+    {
+        "category": "Personal Care",
+        "currency": "INR",
+        "description": "Sandalwood soap, pack of 6 bars",
+        "name": "Mysore Sandal Soap",
+        "price": 240,
+        "stock": 310
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Authentic garam masala powder, 200g",
+        "name": "MDH Garam Masala",
+        "price": 180,
+        "stock": 260
+    },
+    {
+        "category": "Home & Living",
+        "currency": "INR",
+        "description": "Cotton durrie rug with traditional design, 4x6 feet",
+        "name": "Rajasthani Handwoven Durrie",
+        "price": 1650,
+        "stock": 45
+    },
+    {
+        "category": "Kitchen & Dining",
+        "currency": "INR",
+        "description": "Stainless steel dinner plate set, pack of 6",
+        "name": "Milton Stainless Steel Plate Set",
+        "price": 890,
+        "stock": 100
+    },
+    {
+        "category": "Accessories",
+        "currency": "INR",
+        "description": "Handcrafted jute bag with ethnic print",
+        "name": "Craftsvilla Jute Shopping Bag",
+        "price": 320,
+        "stock": 155
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Organic jaggery powder, 1kg pack",
+        "name": "Organic India Jaggery Powder",
+        "price": 195,
+        "stock": 175
+    },
+    {
+        "category": "Personal Care",
+        "currency": "INR",
+        "description": "Neem face wash with natural ingredients, 150ml",
+        "name": "Himalaya Purifying Neem Face Wash",
+        "price": 145,
+        "stock": 380
+    },
+    {
+        "category": "Kitchen & Dining",
+        "currency": "INR",
+        "description": "Iron kadhai for traditional cooking, 2.5 liter",
+        "name": "Prestige Cast Iron Kadhai",
+        "price": 1250,
+        "stock": 60
+    },
+    {
+        "category": "Clothing",
+        "currency": "INR",
+        "description": "Cotton dupatta with block print design",
+        "name": "Biba Block Print Dupatta",
+        "price": 550,
+        "stock": 130
+    },
+    {
+        "category": "Food & Beverages",
+        "currency": "INR",
+        "description": "Premium filter coffee powder, 500g",
+        "name": "Cothas Coffee Powder",
+        "price": 380,
+        "stock": 140
+    },
+    {
+        "category": "Home Decor",
+        "currency": "INR",
+        "description": "Wooden carved wall hanging with Ganesha design",
+        "name": "Crafts Paradise Wooden Wall Art",
+        "price": 950,
+        "stock": 70
+    },
+    {
+        "category": "Personal Care",
+        "currency": "INR",
+        "description": "Chyawanprash for immunity, 500g",
+        "name": "Dabur Chyawanprash",
+        "price": 310,
+        "stock": 240
+    },
+    {
+        "category": "Kitchen & Dining",
+        "currency": "INR",
+        "description": "Insulated steel tiffin carrier, 3 tier",
+        "name": "Milton Lunch Box Set",
+        "price": 720,
+        "stock": 115
+    },
+    {
+        "category": "Footwear",
+        "currency": "INR",
+        "description": "Comfortable rubber hawai chappals, unisex",
+        "name": "Relaxo Hawaii Slippers",
+        "price": 199,
+        "stock": 450
+    }
+]

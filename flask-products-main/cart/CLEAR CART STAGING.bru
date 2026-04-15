@@ -1,0 +1,16 @@
+meta {
+  name: CLEAR CART STAGING
+  type: http
+  seq: 10
+}
+
+delete {
+  url: http://flask-products.solcraftdevs.com/api/cart/clear
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

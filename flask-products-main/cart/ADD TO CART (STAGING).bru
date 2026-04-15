@@ -1,0 +1,23 @@
+meta {
+  name: ADD TO CART (STAGING)
+  type: http
+  seq: 5
+}
+
+post {
+  url: https://flask-products.solcraftdevs.com/api/cart/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "product_id":18,
+    "quantity":2
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

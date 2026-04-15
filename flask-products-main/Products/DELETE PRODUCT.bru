@@ -1,0 +1,23 @@
+meta {
+  name: DELETE PRODUCT
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://localhost:5000/api/products/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "price": 899.99,
+      "stock": 19
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "ORDER ADMIN",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

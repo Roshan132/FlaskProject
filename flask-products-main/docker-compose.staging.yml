@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:15
+    container_name: flask_postgres_staging
+    environment:
+      POSTGRES_USER: flaskuser
+      POSTGRES_PASSWORD: flaskpass
+      POSTGRES_DB: flask_crud_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_staging_data:/var/lib/postgresql/data
+    networks:
+      - flask_network
+    restart: unless-stopped
+
+  flask-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.staging
+    container_name: flask_app_staging
+    env_file:
+      - .env.staging
+    expose:
+      - "5005"
+    depends_on:
+      - db
+    networks:
+      - flask_network
+      - nginx-proxy
+    restart: unless-stopped
+
+volumes:
+  postgres_staging_data:
+
+networks:
+  flask_network:
+    driver: bridge
+  nginx-proxy:
+    external: true

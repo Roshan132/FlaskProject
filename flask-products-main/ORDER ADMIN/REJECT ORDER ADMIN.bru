@@ -1,0 +1,26 @@
+meta {
+  name: REJECT ORDER ADMIN
+  type: http
+  seq: 3
+}
+
+patch {
+  url: http://localhost:5000/api/orders/reject
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJlbWFpbCI6ImtpbmdAc3RvcmVmcm9udCIsImV4cCI6MTc2MzYzOTc2OX0.XZuyG7slShN15nn7nRIfB7aWztHiTWb5L9jRHJk5wNY
+}
+
+body:json {
+  {
+    "order_id":2
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

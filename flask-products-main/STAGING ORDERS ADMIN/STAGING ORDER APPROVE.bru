@@ -1,0 +1,15 @@
+meta {
+  name: STAGING ORDER APPROVE
+  type: http
+  seq: 1
+}
+
+patch {
+  url: http://flask-products.solcraftdevs.com/api/orders/approve
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

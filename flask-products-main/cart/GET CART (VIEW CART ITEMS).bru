@@ -1,0 +1,20 @@
+meta {
+  name: GET CART (VIEW CART ITEMS)
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:5000/api/cart
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0LCJlbWFpbCI6ImN1c3RvbWVyQHN0b3JlZnJvbnQuY29tIiwiZXhwIjoxNzYzNjM4ODY4fQ.R-MV7tfJeliowdhB5QHKMOhmtMuiu84Sy_N0UGVgYoY
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

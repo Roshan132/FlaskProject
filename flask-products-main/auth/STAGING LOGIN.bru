@@ -1,0 +1,27 @@
+meta {
+  name: STAGING LOGIN
+  type: http
+  seq: 5
+}
+
+post {
+  url: https://flask-products.solcraftdevs.com/api/auth/login
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6InN1cGVycGFzc0BrZXl2YXVsdC5vcmciLCJleHAiOjE3NjM0MDkzNDl9.W1pAULMjW7SVzurHueYe39JdX-SlM4cvonBaUiIrDJY
+}
+
+body:json {
+  {
+    "email" : "customer@storefront.com",
+    "password":"secret890"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

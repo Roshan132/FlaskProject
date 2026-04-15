@@ -1,0 +1,22 @@
+meta {
+  name: INCREMENT CART
+  type: http
+  seq: 8
+}
+
+post {
+  url: http://localhost:5000/api/cart/increment
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "product_id":178
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

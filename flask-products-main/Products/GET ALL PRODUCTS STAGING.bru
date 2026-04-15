@@ -1,0 +1,25 @@
+meta {
+  name: GET ALL PRODUCTS STAGING
+  type: http
+  seq: 8
+}
+
+get {
+  url: https://flask-products.solcraftdevs.com/api/products/29
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Laptop",
+      "description": "High performance laptop",
+      "price": 999.99,
+      "stock": 10
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

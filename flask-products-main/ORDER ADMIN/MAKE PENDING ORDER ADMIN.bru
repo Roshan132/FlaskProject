@@ -1,0 +1,26 @@
+meta {
+  name: MAKE PENDING ORDER ADMIN
+  type: http
+  seq: 5
+}
+
+patch {
+  url: http://localhost:5000/api/orders/reject
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJlbWFpbCI6ImtpbmdAc3RvcmVmcm9udCIsImV4cCI6MTc2NDE1ODIxMX0.TWxujzoDOZ1vjgryf4Mb5jS_CljKNf4iFJ9jp39-HQI
+}
+
+body:json {
+  {
+    "order_id":3
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

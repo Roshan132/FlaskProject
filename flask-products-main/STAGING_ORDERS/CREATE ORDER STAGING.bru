@@ -1,0 +1,20 @@
+meta {
+  name: CREATE ORDER STAGING
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://flask-products.solcraftdevs.com/api/orders/create
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6ImN1c3RvbWVyQHN0b3JlZnJvbnQuY29tIiwiZXhwIjoxNzYzNTgxOTAxfQ.IQfmtoWGir9SdCxg2disr6U0DSxzLVFHMTf-cz6H850
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

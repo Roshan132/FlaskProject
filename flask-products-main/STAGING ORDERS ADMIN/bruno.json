@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "STAGING ORDERS ADMIN",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

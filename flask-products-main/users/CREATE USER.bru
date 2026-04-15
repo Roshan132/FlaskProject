@@ -1,0 +1,23 @@
+meta {
+  name: CREATE USER
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:5000/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name" : "Manish",
+    "email" : "mkpgtr@gmail.com"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

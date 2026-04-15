@@ -1,0 +1,20 @@
+meta {
+  name: ORDER DETAILS
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://flask-products.solcraftdevs.com/api/orders/1
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6ImN1c3RvbWVyQHN0b3JlZnJvbnQuY29tIiwiZXhwIjoxNzYzNjIzNDM5fQ.vsp5ZnpNK7nZVpNF6J0TolUOywG8LLoqN3tFW1bKjVk
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

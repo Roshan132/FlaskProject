@@ -1,0 +1,25 @@
+meta {
+  name: CREATE PRODUCT
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:5000/api/products
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "iPhone 15",
+    "description": "Latest Apple smartphone",
+    "price": 79999,
+    "stock": 25
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
